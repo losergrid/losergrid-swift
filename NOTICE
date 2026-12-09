@@ -1,0 +1,6 @@
+LosergridKit
+Derived repository: Apache Usergrid Swift SDK (https://github.com/apache/usergrid-swift).
+Original sources retain their Apache Software Foundation license headers.
+The package manifest and primary README were replaced for Losergrid in December 2026.
+New Swift 6 implementation: Sources/LosergridKit; original implementation remains in Source/.
+This project is not endorsed by the Apache Software Foundation.

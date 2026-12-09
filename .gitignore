@@ -26,3 +26,5 @@ ActivityFeed/ActivityFeed.xcworkspace/xcuserdata/ApigeeCorporation.xcuserdatad/x
 
 #Intellij
 .idea
+.build/
+.swiftpm/
