@@ -38,8 +38,9 @@ the client does not automatically synchronize a Keychain entry with refresh or l
 ## Development and verification
 
 `swift test` runs protocol-stubbed transport, error, pagination and auth tests.
-CI builds on macOS and Linux. Real-server compatibility and an iOS simulator build
-remain required before a release; the stub tests do not prove these.
+CI builds on macOS and Linux. Local verification: seven tests passed with Swift 6.4,
+and the package compiled for the arm64 iOS 17 simulator target with the Xcode 27 SDK.
+Real-server compatibility remains required before a release; stub tests do not prove it.
 No push notifications or realtime subscription API is exposed: Losergrid currently has
 no corresponding implementation. NATS is server-side infrastructure.
 
